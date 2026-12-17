@@ -1,5 +1,11 @@
 # Repository instructions
 
+## GitHub Actions naming
+
+- In new or edited workflows, give each job a `name` that describes the component and purpose, such as `API unit tests`. Give each step a `name` that states the action and target, such as `Run API unit tests` or `Lint web sources`. Name the check even when a script wraps it.
+- Label setup, uploads, deployments and maintenance by what they do, such as `Install dependencies`, `Upload test results` and `Deploy API`. Reserve test labels for actual checks.
+- Preserve required check names, job and step IDs, and labels consumed by automation. Keep existing CI entrypoints and avoid duplicate jobs.
+
 ## Pull request workflow
 
 **Branch → Commit → PR → CI → Codex review → Merge**
